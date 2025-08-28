@@ -1,0 +1,30 @@
+# virtual env
+.venv/
+
+# python build/cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# local config & secrets
+.env
+
+# reports/artifacts
+reports/
+htmlcov/
+coverage.xml
+.coverage*
+junit.xml
+
+# OS / IDE noise
+.DS_Store
+.vscode/
+.idea/
+
+# webdriver logs
+chromedriver.log
+geckodriver.log
+
+# private constants with real data
+constants_private.py
